@@ -1,0 +1,14 @@
+# 화면 실시간 번역 오버레이 - 패키지 목록
+# 설치 방법: install.bat 실행 (PyTorch는 별도 처리됨)
+#
+# PyTorch는 아래 명령어로 별도 설치 (CUDA 12.8 / Blackwell GPU):
+#   pip install torch --pre --index-url https://download.pytorch.org/whl/nightly/cu128
+
+transformers>=4.40.0
+accelerate>=0.27.0
+sentencepiece>=0.1.99
+pillow>=10.0.0
+mss>=9.0.0
+winsdk>=1.0.0b10
+pystray>=0.19.0
+pywin32>=306

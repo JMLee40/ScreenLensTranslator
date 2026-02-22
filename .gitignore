@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Logs
+*.log
+translate.log
+
+# Debug images (generated at runtime)
+debug_capture.png
+debug_last_region.png
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE / Dev tools
+.claude/
+.vscode/
+.idea/

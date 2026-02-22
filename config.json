@@ -1,0 +1,19 @@
+{
+  "target_lang": "Korean",
+  "source_lang": "ja-JP",
+  "overlay_opacity": 1.0,
+  "overlay_bg_color": "#1a1a2e",
+  "overlay_text_color": "#e0e0e0",
+  "overlay_font_size": 14,
+  "overlay_font_family": "Malgun Gothic",
+  "cache_max_size": 200,
+  "show_original_text": false,
+  "ocr_candidate_langs": [
+    "en-US",
+    "ja-JP",
+    "zh-Hans-CN",
+    "zh-Hant-TW"
+  ],
+  "ocr_poll_interval": 1.0,
+  "stabilization_seconds": 0.5
+}
